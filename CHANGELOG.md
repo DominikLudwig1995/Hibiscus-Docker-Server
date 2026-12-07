@@ -2,6 +2,12 @@
 
 One section per ISO week, generated from the merged pull requests (ProxmoxAnsible, scripts/changelog.py).
 
+## Week 2026-W49 (30.11. to 06.12.2026)
+
+- Changelog 2026-W48 ([#70](https://git.hieronymi-ludwig.de/dominik/Hibiscus-Docker-Server/pulls/70), 30.11.)
+- Update ubuntu:26.04 Docker digest to 2431ef4 ([#71](https://git.hieronymi-ludwig.de/dominik/Hibiscus-Docker-Server/pulls/71), 03.12.)
+- Update ubuntu:26.04 Docker digest to a8417de ([#72](https://git.hieronymi-ludwig.de/dominik/Hibiscus-Docker-Server/pulls/72), 04.12.)
+
 ## Week 2026-W48 (23.11. to 29.11.2026)
 
 - Changelog 2026-W47 ([#65](https://git.hieronymi-ludwig.de/dominik/Hibiscus-Docker-Server/pulls/65), 23.11.)

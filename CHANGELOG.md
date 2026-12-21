@@ -2,6 +2,13 @@
 
 One section per ISO week, generated from the merged pull requests (ProxmoxAnsible, scripts/changelog.py).
 
+## Week 2026-W51 (14.12. to 20.12.2026)
+
+- Changelog 2026-W50 ([#79](https://git.hieronymi-ludwig.de/dominik/Hibiscus-Docker-Server/pulls/79), 14.12.)
+- Update postgres:19-alpine Docker digest to c11abae ([#80](https://git.hieronymi-ludwig.de/dominik/Hibiscus-Docker-Server/pulls/80), 17.12.)
+- Update postgres:19-alpine Docker digest to 6b82e2d ([#81](https://git.hieronymi-ludwig.de/dominik/Hibiscus-Docker-Server/pulls/81), 18.12.)
+- Update python:3.15-slim Docker digest to 614f360 ([#82](https://git.hieronymi-ludwig.de/dominik/Hibiscus-Docker-Server/pulls/82), 20.12.)
+
 ## Week 2026-W50 (07.12. to 13.12.2026)
 
 - Changelog 2026-W49 ([#73](https://git.hieronymi-ludwig.de/dominik/Hibiscus-Docker-Server/pulls/73), 07.12.)

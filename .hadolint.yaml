@@ -1,0 +1,7 @@
+---
+# Warnings fail the build. OS packages stay unpinned: the base image is pinned by digest
+# and Renovate updates it, pinning apt/apk versions would break every base image update.
+failure-threshold: warning
+ignored:
+  - DL3008
+  - DL3018

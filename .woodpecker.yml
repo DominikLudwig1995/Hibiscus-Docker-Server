@@ -13,7 +13,7 @@ steps:
 
   # Dockerfile lint; rules in .hadolint.yaml (repo audit 2026-12-23).
   hadolint:
-    image: hadolint/hadolint:v2.14.0-debian
+    image: hadolint/hadolint:v2.17.0-debian@sha256:60a367c4f6679361127a2ab02bf783bbcea8f08bc6abc244416824423861c92b
     commands:
       - hadolint Dockerfile
 

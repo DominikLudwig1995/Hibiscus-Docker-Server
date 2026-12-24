@@ -49,6 +49,8 @@ RUN python3 -m venv /opt/venv && \
 # ── Stage 3: runtime ──────────────────────────────────────────────────────────
 FROM ubuntu:26.04@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd
 
+# USERNAME is the account name, not a secret
+# hadolint ignore=DL3064
 ARG USERNAME=hibiscus
 ARG USER_UID=1000
 ARG USER_GID=1000
@@ -96,6 +98,6 @@ WORKDIR /home/$USERNAME
 EXPOSE 8888
 
 HEALTHCHECK --interval=30s --timeout=10s --start-period=90s --retries=3 \
-    CMD wget -qO- http://localhost:8888/ || exit 1
+    CMD ["sh", "-c", "wget -qO- http://localhost:8888/ || exit 1"]
 
 ENTRYPOINT ["/entrypoint.sh"]

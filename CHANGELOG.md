@@ -2,6 +2,14 @@
 
 One section per ISO week, generated from the merged pull requests (ProxmoxAnsible, scripts/changelog.py).
 
+## Week 2026-W52 (21.12. to 27.12.2026)
+
+- Changelog 2026-W51 ([#83](https://git.hieronymi-ludwig.de/dominik/Hibiscus-Docker-Server/pulls/83), 21.12.)
+- ci: hadolint for the Dockerfile ([#84](https://git.hieronymi-ludwig.de/dominik/Hibiscus-Docker-Server/pulls/84), 23.12.)
+- Update python:3.15-slim Docker digest to 0f67aa5 ([#86](https://git.hieronymi-ludwig.de/dominik/Hibiscus-Docker-Server/pulls/86), 24.12.)
+- Update hadolint/hadolint Docker tag to v2.17.0 ([#87](https://git.hieronymi-ludwig.de/dominik/Hibiscus-Docker-Server/pulls/87), 24.12.)
+- ci: pass hadolint 2.17 ([#88](https://git.hieronymi-ludwig.de/dominik/Hibiscus-Docker-Server/pulls/88), 24.12.)
+
 ## Week 2026-W51 (14.12. to 20.12.2026)
 
 - Changelog 2026-W50 ([#79](https://git.hieronymi-ludwig.de/dominik/Hibiscus-Docker-Server/pulls/79), 14.12.)
